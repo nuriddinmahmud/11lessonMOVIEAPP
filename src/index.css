@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@font-face {
+  font-family: Inter;
+  src: url("../src/fonts/Inter-VariableFont_opsz\,wght.ttf");
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  background: black;
+}
+
+@theme {
+  --color-primary: #c61f1f;
+  --color-dark: #1e1e1e;
+  --color-content: #111111;
+  --color-footer_primary: #a1a1a1;
+}
+
+.container {
+  max-width: 1212px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
